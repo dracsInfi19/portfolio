@@ -1,33 +1,23 @@
 # Portfolio — Adarsh S Vajrawad
 
-Personal portfolio built from the content of my GitHub repositories.
-Theme: **Electronics · VLSI · Approximate Computing · Embedded Systems · Research**
+VLSI-themed, static 3-page portfolio (no build step), ready for Vercel.
 
-```text
-LEARN → BUILD → MEASURE → OPTIMIZE → RESEARCH
-```
-
-## What's inside
-
-| File | Purpose |
+| Page | File |
 |---|---|
-| `index.html` | Single-page portfolio (About, Research, Projects, Skills, Repositories, Contact) |
-| `style.css` | Dark navy + cyan hardware theme, responsive |
+| About me | `index.html` |
+| GitHub repos | `repos.html` (live from the GitHub API, static fallback) |
+| Contact | `contact.html` |
 
-## Content sources
+**Interactive:** 3D silicon chip (three.js, drag + click), 2D circuit-trace canvas that reacts to the cursor, tilt cards, an interactive full-adder lab, 3D CSS cube, repo filter.
 
-- **dracsInfi19** — profile README (focus areas, skill matrix, research workflow)
-- **Review-Papers** — approximate 4:2 compressor paper review (Momeni et al., IEEE TC 2015)
-- **RESEARCH-PAPERS** — deep learning and quantum research domains
-- **SipkeCenter-X-Adarsh** — educational website
-- **Python_practice** — Python practice problems
-- **Classical-Projects** — classical engineering projects
+## Fill in your details
+Edit `config.js` — `about` and `contact` fields. Empty fields show a placeholder.
 
-## Run locally
+## Deploy on Vercel
+1. Import this repo in Vercel → Framework preset: **Other**, no build command, output directory: root.
+2. Deploy. `vercel.json` sets clean URLs, security headers (CSP, HSTS, etc.) and caching.
 
-Open `index.html` in a browser — no build step needed.
-
-## Deploy
-
-GitHub Pages: *Settings → Pages → Deploy from branch → `main` / root*
-(Pages on a private repo requires a paid GitHub plan.)
+## Notes
+- three.js r128 loads from cdnjs; the CSP in `vercel.json` allows only that host.
+- Contact form opens the visitor's mail app (`mailto:`); swap in Formspree/Resend later if you want server-side delivery.
+- Respects `prefers-reduced-motion`; falls back gracefully without WebGL.

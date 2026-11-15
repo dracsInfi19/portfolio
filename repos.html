@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub Repositories — Adarsh S Vajrawad</title>
+<meta name="description" content="Public GitHub repositories: research paper reviews, Python practice, an educational website and engineering projects.">
+<meta name="theme-color" content="#020617">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="repos">
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="nav"><a class="logo" href="index.html">dracsInfi19<i>_</i></a>
+<nav aria-label="Main"><a data-page="about" href="index.html">About me</a><a data-page="repos" href="repos.html">GitHub repos</a><a data-page="contact" href="contact.html">Contact</a></nav></header>
+<main>
+<section>
+<p class="tag">◉ SOURCE CONTROL</p>
+<h1>GitHub <span class="ac">repositories</span></h1>
+<p class="lead">Pulled live from GitHub. Click a card to open the repo; hover to tilt.</p>
+<div class="stats" style="margin-top:22px"><div><b id="s-n">–</b>public repos</div><div><b id="s-l">–</b>languages</div></div>
+<div class="bar"><input id="q" type="search" placeholder="filter repos… (name, language, keyword)" aria-label="Filter repositories"><a class="btn" href="https://github.com/dracsInfi19" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a></div>
+<div id="repos" class="grid" aria-live="polite"><p class="muted">Loading repositories…</p></div>
+</section>
+</main>
+<footer>BUILD · MEASURE · OPTIMIZE · REPEAT</footer>
+<script src="config.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

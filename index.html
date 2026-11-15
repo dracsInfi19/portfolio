@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adarsh S Vajrawad — VLSI &amp; Hardware Portfolio</title>
+<meta name="description" content="ECE student working on VLSI design, RTL/Verilog, approximate computing and embedded systems.">
+<meta name="theme-color" content="#020617">
+<meta property="og:title" content="Adarsh S Vajrawad — VLSI &amp; Hardware Portfolio">
+<meta property="og:description" content="Engineering the hardware behind everything.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="nav"><a class="logo" href="index.html">dracsInfi19<i>_</i></a>
+<nav aria-label="Main"><a data-page="about" href="index.html">About me</a><a data-page="repos" href="repos.html">GitHub repos</a><a data-page="contact" href="contact.html">Contact</a></nav></header>
+<main>
+<section class="hero">
+<div>
+<p class="tag">◉ SYSTEM ONLINE</p>
+<h1>Hi, I'm <span class="ac">Adarsh</span>.<br>I design the hardware behind everything.</h1>
+<p class="typed" aria-hidden="true"><span id="typed"></span><span class="cur"></span></p>
+<p class="lead">Electronics &amp; Communication Engineering student exploring VLSI, RTL design, computer arithmetic and approximate computing.</p>
+<div class="row"><a class="btn pri" href="repos.html">See my repos</a><a class="btn" href="contact.html">Get in touch</a></div>
+</div>
+<div id="chip" role="img" aria-label="Interactive 3D silicon chip. Drag to rotate, click for a power surge."><p class="hint">drag to rotate · click to power surge</p></div>
+</section>
+
+<section id="about">
+<h2 class="rv"><em>01 //</em>About me</h2>
+<div class="two">
+<div class="card rv">
+<h3>Bio</h3>
+<p data-cfg="about.bio">Bio coming soon.</p>
+<h3 style="margin-top:16px">Education</h3>
+<p data-cfg="about.education">Education details coming soon.</p>
+<h3 style="margin-top:16px">Location</h3>
+<p data-cfg="about.location">Location coming soon.</p>
+<div class="chips"><span>VLSI</span><span>RTL / Verilog</span><span>Approximate computing</span><span>4:2 compressors</span><span>Embedded · ESP32</span><span>Quantum comms</span></div>
+</div>
+<div class="card lab tilt rv" id="adder">
+<h3>Logic lab · 1-bit full adder</h3>
+<p>Toggle the inputs and watch Sum and Cout respond.</p>
+<div class="sws"><button class="sw" data-k="A" aria-pressed="false">A</button><button class="sw" data-k="B" aria-pressed="false">B</button><button class="sw" data-k="C" aria-pressed="false">Cin</button></div>
+<div class="leds"><div class="led" id="o-sum"><b></b>SUM</div><div class="led" id="o-cout"><b></b>COUT</div></div>
+<p id="eq"></p>
+</div>
+</div>
+<div class="flow rv"><span>Circuit</span><i>→</i><span>Logic</span><i>→</i><span>Architecture</span><i>→</i><span>RTL</span><i>→</i><span>Hardware</span><i>→</i><span>System</span><i>→</i><span>Research</span></div>
+</section>
+
+<section>
+<h2 class="rv"><em>02 //</em>What I work on</h2>
+<div class="grid">
+<article class="card tilt rv"><h3>Approximate computing</h3><p>Trading small, controlled errors for savings in power, area and delay in 4:2 compressors and multipliers.</p></article>
+<article class="card tilt rv"><h3>Verilog / RTL</h3><p>Modules, testbenches and simulation of arithmetic circuits on the way to synthesis.</p></article>
+<article class="card tilt rv"><h3>Embedded systems</h3><p>ESP32 and Arduino builds: a vehicle black box, an ultrasonic/PIR radar.</p></article>
+<article class="card tilt rv"><h3>Research reading</h3><p>Paper reviews with notes on architecture, truth tables, error analysis and gaps.</p></article>
+</div>
+</section>
+</main>
+<footer>BUILD · MEASURE · OPTIMIZE · REPEAT</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="config.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

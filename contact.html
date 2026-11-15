@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Adarsh S Vajrawad</title>
+<meta name="description" content="Get in touch with Adarsh S Vajrawad.">
+<meta name="theme-color" content="#020617">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="nav"><a class="logo" href="index.html">dracsInfi19<i>_</i></a>
+<nav aria-label="Main"><a data-page="about" href="index.html">About me</a><a data-page="repos" href="repos.html">GitHub repos</a><a data-page="contact" href="contact.html">Contact</a></nav></header>
+<main>
+<section>
+<p class="tag">◉ OPEN CHANNEL</p>
+<h1>Let's <span class="ac">connect</span></h1>
+<div class="scene" aria-hidden="true"><div class="cube"><b>0</b><b>1</b><b>0</b><b>1</b><b>1</b><b>0</b></div></div>
+<div class="two">
+<div class="card rv">
+<h3>Details</h3>
+<div class="ci"><span>EMAIL</span><a data-cfg="contact.email" data-pre="mailto:">Not added yet</a></div>
+<div class="ci"><span>PHONE</span><a data-cfg="contact.phone" data-pre="tel:">Not added yet</a></div>
+<div class="ci"><span>LINKEDIN</span><a data-cfg="contact.linkedin">Not added yet</a></div>
+<div class="ci"><span>LOCATION</span><span data-cfg="contact.location">Not added yet</span></div>
+<div class="ci"><span>GITHUB</span><a href="https://github.com/dracsInfi19" target="_blank" rel="noopener noreferrer">github.com/dracsInfi19</a></div>
+</div>
+<div class="card rv">
+<h3>Send a message</h3>
+<form id="form" novalidate>
+<label for="n">NAME</label><input id="n" name="name" required autocomplete="name">
+<label for="e">EMAIL</label><input id="e" name="email" type="email" required autocomplete="email">
+<label for="m">MESSAGE</label><textarea id="m" name="message" rows="5" required></textarea>
+<button class="btn pri" type="submit">Send ▸</button>
+<p class="note" id="note" role="status"></p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer>BUILD · MEASURE · OPTIMIZE · REPEAT</footer>
+<script src="config.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

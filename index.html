@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adarsh S Vajrawad — VLSI & Hardware Portfolio</title>
+  <meta name="description" content="Electronics & Communication Engineering student working on VLSI, approximate computing, embedded systems and research.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="#top" class="logo">dracsInfi19<span>_</span></a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#repos">Repositories</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="tag">◉ SYSTEM ONLINE</p>
+    <h1>Engineering the hardware<br><span class="accent">behind everything.</span></h1>
+    <p class="lead">
+      I'm <strong>Adarsh S Vajrawad</strong>, an Electronics &amp; Communication Engineering student
+      working across digital design, VLSI, approximate computing and embedded systems.
+    </p>
+    <div class="pipeline">
+      <span>LEARN</span><i>→</i><span>BUILD</span><i>→</i><span>MEASURE</span><i>→</i><span>OPTIMIZE</span><i>→</i><span>RESEARCH</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#research">View research</a>
+      <a class="btn" href="https://github.com/dracsInfi19" target="_blank" rel="noopener">GitHub profile</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2><em>01 //</em> About</h2>
+    <div class="grid two">
+      <div>
+        <p>
+          My goal isn't to learn technologies in isolation — it's to understand how they connect,
+          from a single circuit all the way up to a research question.
+        </p>
+        <p>
+          I work with Verilog and RTL, study computer arithmetic, build microcontroller-based systems,
+          and read research papers to find gaps worth exploring. I also built an educational website
+          to share study material with fellow students.
+        </p>
+      </div>
+      <pre class="chain">CIRCUIT
+  ↓
+LOGIC
+  ↓
+ARCHITECTURE
+  ↓
+RTL
+  ↓
+HARDWARE
+  ↓
+SYSTEM
+  ↓
+RESEARCH</pre>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research">
+    <h2><em>02 //</em> Primary research</h2>
+    <div class="card wide">
+      <h3>Approximate computing · 4:2 compressors → multipliers</h3>
+      <p>
+        How much accuracy are we willing to trade for hardware efficiency? I study how small arithmetic
+        approximations in 4:2 compressors affect power, area, delay and error when they are combined in
+        multiplier compressor trees.
+      </p>
+      <div class="metrics">
+        <span>Error Distance</span><span>Error Rate</span><span>Mean Error</span>
+        <span>Worst-case Error</span><span>Power</span><span>Area</span><span>Delay</span>
+      </div>
+    </div>
+
+    <div class="card wide">
+      <h3>Paper review — Momeni, Han, Montuschi &amp; Lombardi (IEEE Trans. Computers, 2015)</h3>
+      <p>
+        <strong>Design and Analysis of Approximate Compressors for Multiplication.</strong>
+        My notes walk through the exact 4:2 compressor and the three-phase derivation of approximate
+        Design&nbsp;1: setting Carry′ = Cin, simplifying Sum, and using Cout′ = (x1+x2)(x3+x4) to
+        compensate error distance.
+      </p>
+      <ul class="facts">
+        <li><b>12 / 32</b> outputs differ from exact → <b>37.5%</b> error rate</li>
+        <li>Lower delay, complexity and power than the exact design</li>
+        <li>Carry matches Cin in 25 of 32 input states — the key observation</li>
+      </ul>
+      <a class="link" href="https://doi.org/10.1109/TC.2014.2308214" target="_blank" rel="noopener">DOI 10.1109/TC.2014.2308214 ↗</a>
+    </div>
+
+    <div class="workflow">
+      <span>Find papers</span><i>→</i><span>Read</span><i>→</i><span>Notes</span><i>→</i>
+      <span>Reproduce</span><i>→</i><span>Compare</span><i>→</i><span>Research gap</span><i>→</i>
+      <span>Verilog</span><i>→</i><span>Simulate</span><i>→</i><span>Improve</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2><em>03 //</em> Projects</h2>
+    <div class="grid three">
+      <article class="card">
+        <p class="tag small">ESP32</p>
+        <h3>Vehicle Black Box</h3>
+        <p>Experimental system combining GPS, IMU and RTC for event detection, data logging, audio capture and Wi-Fi upload.</p>
+      </article>
+      <article class="card">
+        <p class="tag small">ARDUINO</p>
+        <h3>Radar System</h3>
+        <p>HC-SR04 ultrasonic + PIR sensing with a servo sweep, processed on an Arduino and reported through LEDs, buzzer and serial.</p>
+      </article>
+      <article class="card">
+        <p class="tag small">QUANTUM COMMS</p>
+        <h3>Quantum Communication</h3>
+        <p>BB84-inspired polarization-based key exchange: weak laser pulses, basis comparison, QBER, Eve simulation and error correction concepts.</p>
+      </article>
+      <article class="card">
+        <p class="tag small">HTML · CSS · JS</p>
+        <h3>SpikeCenter</h3>
+        <p>Educational website with organized notes, syllabi and exam material for Chemistry, Mathematics, Mechanics, Civil and Python.</p>
+      </article>
+      <article class="card">
+        <p class="tag small">PYTHON</p>
+        <h3>Python Practice</h3>
+        <p>A growing collection of Python practice problems kept in one place.</p>
+      </article>
+      <article class="card">
+        <p class="tag small">ENGINEERING</p>
+        <h3>Classical Projects</h3>
+        <p>Home for classical engineering projects — in progress.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2><em>04 //</em> Skill matrix</h2>
+    <div class="grid four">
+      <div class="card"><h3>Software</h3><p>Python · C · C++ · Java · Git · GitHub</p></div>
+      <div class="card"><h3>Digital</h3><p>Logic gates · Boolean algebra · Combinational &amp; sequential logic · Arithmetic</p></div>
+      <div class="card"><h3>VLSI</h3><p>Verilog · RTL · Compressors · Multipliers · CMOS</p></div>
+      <div class="card"><h3>Hardware</h3><p>Arduino · ESP32 · Sensors · Actuators · Communication</p></div>
+    </div>
+
+    <div class="bars">
+      <div><label>Digital electronics</label><div class="bar"><div style="width:90%"></div></div></div>
+      <div><label>Embedded systems</label><div class="bar"><div style="width:70%"></div></div></div>
+      <div><label>Verilog / RTL</label><div class="bar"><div style="width:65%"></div></div></div>
+      <div><label>Research</label><div class="bar"><div style="width:65%"></div></div></div>
+      <div><label>VLSI fundamentals</label><div class="bar"><div style="width:60%"></div></div></div>
+      <div><label>Approximate computing</label><div class="bar"><div style="width:55%"></div></div></div>
+      <div><label>Quantum communication</label><div class="bar"><div style="width:40%"></div></div></div>
+    </div>
+    <p class="note">Bars reflect my current learning focus, not formal proficiency scores.</p>
+  </section>
+
+  <!-- REPOS -->
+  <section id="repos">
+    <h2><em>05 //</em> GitHub repositories</h2>
+    <ul class="repos">
+      <li><a href="https://github.com/dracsInfi19/Review-Papers" target="_blank" rel="noopener">Review-Papers</a><span>Reviewed research papers &amp; notes</span></li>
+      <li><a href="https://github.com/dracsInfi19/RESEARCH-PAPERS" target="_blank" rel="noopener">RESEARCH-PAPERS</a><span>Deep learning and research of quantum domains</span></li>
+      <li><a href="https://github.com/dracsInfi19/SipkeCenter-X-Adarsh" target="_blank" rel="noopener">SipkeCenter-X-Adarsh</a><span>Educational website</span></li>
+      <li><a href="https://github.com/dracsInfi19/Python_practice" target="_blank" rel="noopener">Python_practice</a><span>Python practice problems</span></li>
+      <li><a href="https://github.com/dracsInfi19/Classical-Projects" target="_blank" rel="noopener">Classical-Projects</a><span>Classical engineering projects</span></li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2><em>06 //</em> Connect</h2>
+    <p>Always learning. Always building. Always researching.</p>
+    <a class="btn primary" href="https://github.com/dracsInfi19" target="_blank" rel="noopener">github.com/dracsInfi19</a>
+  </section>
+</main>
+
+<footer>
+  <p>ENGINEERING IS A JOURNEY · NOT A DESTINATION · BUILD · MEASURE · OPTIMIZE · REPEAT</p>
+</footer>
+
+</body>
+</html>

@@ -5,11 +5,11 @@ window.SITE = {
   handle: "dracsInfi19",
   about: {
     bio: "",
-    education: "",
+    education: "BE Electronics and Communication Engineering, 2nd year — Cambridge Institute of Technology, Bengaluru",
     location: ""
   },
   contact: {
-    email: "",
+    email: "adarshsv14@gmail.com",
     phone: "",
     linkedin: "",
     location: ""

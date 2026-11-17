@@ -6,12 +6,12 @@ window.SITE = {
   about: {
     bio: "",
     education: "BE Electronics and Communication Engineering, 2nd year — Cambridge Institute of Technology, Bengaluru",
-    location: ""
+    location: "Bengaluru, Karnataka, India"
   },
   contact: {
     email: "adarshsv14@gmail.com",
     phone: "",
     linkedin: "https://www.linkedin.com/in/adarsh-s-vajrawad-4ba66b386",
-    location: ""
+    location: "Bengaluru, Karnataka, India"
   }
 };

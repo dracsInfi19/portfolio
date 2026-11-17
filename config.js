@@ -11,7 +11,7 @@ window.SITE = {
   contact: {
     email: "adarshsv14@gmail.com",
     phone: "",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/adarsh-s-vajrawad-4ba66b386",
     location: ""
   }
 };

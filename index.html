@@ -40,7 +40,7 @@
 <p data-cfg="about.education">Education details coming soon.</p>
 <h3 style="margin-top:16px">Location</h3>
 <p data-cfg="about.location">Location coming soon.</p>
-<div class="chips"><span>VLSI</span><span>RTL / Verilog</span><span>Approximate computing</span><span>4:2 compressors</span><span>Embedded · ESP32</span><span>Quantum comms</span></div>
+<div class="chips"><span>VLSI</span><span>RTL / Verilog</span><span>Approximate computing</span><span>4:2 compressors</span><span>Embedded · ESP32 · LoRa</span><span>Quantum comms</span></div>
 </div>
 <div class="card lab tilt rv" id="adder">
 <h3>Logic lab · 1-bit full adder</h3>
@@ -57,9 +57,18 @@
 <h2 class="rv"><em>02 //</em>What I work on</h2>
 <div class="grid">
 <article class="card tilt rv"><h3>Approximate computing</h3><p>Trading small, controlled errors for savings in power, area and delay in 4:2 compressors and multipliers.</p></article>
-<article class="card tilt rv"><h3>Verilog / RTL</h3><p>Modules, testbenches and simulation of arithmetic circuits on the way to synthesis.</p></article>
-<article class="card tilt rv"><h3>Embedded systems</h3><p>ESP32 and Arduino builds: a vehicle black box, an ultrasonic/PIR radar.</p></article>
+<article class="card tilt rv"><h3>Verilog / RTL</h3><p>Modules, testbenches and simulation of arithmetic circuits on the way to synthesis. Currently building a pipelined RISC-V core.</p></article>
+<article class="card tilt rv"><h3>Embedded systems</h3><p>ESP32 and LoRa builds: a multi-hop mesh SOS system with a gateway engine, simulator and web dashboard.</p></article>
 <article class="card tilt rv"><h3>Research reading</h3><p>Paper reviews with notes on architecture, truth tables, error analysis and gaps.</p></article>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="rv"><em>03 //</em>Projects</h2>
+<div class="grid">
+<article class="card tilt rv"><h3>Gods Hand</h3><p>LoRa mesh SOS system for flood scenarios. Python gateway engine with link-quality routing (Dijkstra), SOS validation, priority scoring, Kalman-filtered GPS refinement and DBSCAN incident clustering, plus a Leaflet web dashboard. 23 unit tests. Node firmware and drone verification in progress.</p><div class="chips"><span>Python</span><span>LoRa</span><span>ESP32</span><span>Leaflet</span></div><p style="margin-top:12px"><a href="https://github.com/dracsInfi19/Gods-Hand" target="_blank" rel="noopener">View on GitHub →</a></p></article>
+<article class="card tilt rv"><h3>RISC-V core · in progress</h3><p>Pipelined RISC-V core in Verilog with one custom instruction. Target: measured speedup against area cost, verified with testbenches.</p><div class="chips"><span>Verilog</span><span>RISC-V</span><span>Pipeline</span><span>Testbench</span></div></article>
+<article class="card tilt rv"><h3>Quantum communication</h3><p>BB84-inspired experiment with polarized weak-laser communication, key generation, QBER measurement and eavesdropper simulation.</p><div class="chips"><span>Polarization</span><span>QBER</span></div></article>
 </div>
 </section>
 </main>

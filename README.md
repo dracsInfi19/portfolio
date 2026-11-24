@@ -1,10 +1,14 @@
 # Portfolio — Adarsh S Vajrawad
 
+[![Live portfolio](https://img.shields.io/badge/%E2%96%B6_LIVE_PORTFOLIO-vichaar--adarsh.vercel.app-00D9FF?style=for-the-badge&labelColor=020617)](https://vichaar-adarsh.vercel.app/)
+
+**Live site: <https://vichaar-adarsh.vercel.app/>**
+
 VLSI-themed, static 3-page portfolio (no build step), ready for Vercel.
 
 | Page | File |
 |---|---|
-| About me | `index.html` |
+| About me, work areas, projects | `index.html` |
 | GitHub repos | `repos.html` (live from the GitHub API, static fallback) |
 | Contact | `contact.html` |
 
